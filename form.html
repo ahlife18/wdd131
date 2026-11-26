@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Share your experience with a product in this WDD 131 product review form."
+    />
+    <meta name="author" content="Emmanuel Kolawole" />
+    <title>Product Review | WDD 131</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/form.css" />
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/form.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">WDD 131 <span>Product Reviews</span></a>
+      <a class="home-link" href="index.html">Course home</a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">Your experience matters</p>
+        <h1 id="page-title">Product Review</h1>
+        <p class="intro-copy">
+          Tell us what you think. Your feedback helps others choose the right product.
+        </p>
+      </section>
+
+      <form class="review-form" action="review.html" method="get">
+        <div class="form-field">
+          <label for="productName">Product Name <span class="required-note">(required)</span></label>
+          <select id="productName" name="productName" required>
+            <option value="" disabled selected>Select a Product ...</option>
+          </select>
+        </div>
+
+        <fieldset class="rating-field">
+          <legend>Overall Rating <span class="required-note">(required)</span></legend>
+          <div class="rating-options">
+            <label class="rating-option" for="rating1">
+              <input id="rating1" name="overallRating" type="radio" value="1" required />
+              <span class="stars" aria-hidden="true">☆</span>
+              <span class="visually-hidden">1 star</span>
+            </label>
+            <label class="rating-option" for="rating2">
+              <input id="rating2" name="overallRating" type="radio" value="2" required />
+              <span class="stars" aria-hidden="true">☆☆</span>
+              <span class="visually-hidden">2 stars</span>
+            </label>
+            <label class="rating-option" for="rating3">
+              <input id="rating3" name="overallRating" type="radio" value="3" required />
+              <span class="stars" aria-hidden="true">☆☆☆</span>
+              <span class="visually-hidden">3 stars</span>
+            </label>
+            <label class="rating-option" for="rating4">
+              <input id="rating4" name="overallRating" type="radio" value="4" required />
+              <span class="stars" aria-hidden="true">☆☆☆☆</span>
+              <span class="visually-hidden">4 stars</span>
+            </label>
+            <label class="rating-option" for="rating5">
+              <input id="rating5" name="overallRating" type="radio" value="5" required />
+              <span class="stars" aria-hidden="true">☆☆☆☆☆</span>
+              <span class="visually-hidden">5 stars</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="installationDate">Date of Installation <span class="required-note">(required)</span></label>
+          <input id="installationDate" name="installationDate" type="date" required />
+        </div>
+
+        <fieldset class="features-field">
+          <legend>Useful Features <span class="field-hint">(Check all that apply)</span></legend>
+          <div class="checkbox-options">
+            <label for="feature-durable">
+              <input id="feature-durable" name="features" type="checkbox" value="durable" />
+              Durable
+            </label>
+            <label for="feature-easy">
+              <input id="feature-easy" name="features" type="checkbox" value="easy-to-use" />
+              Easy to use
+            </label>
+            <label for="feature-efficient">
+              <input id="feature-efficient" name="features" type="checkbox" value="energy-efficient" />
+              Energy efficient
+            </label>
+            <label for="feature-value">
+              <input id="feature-value" name="features" type="checkbox" value="good-value" />
+              Good value
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="writtenReview">Written Review <span class="field-hint">(optional)</span></label>
+          <textarea id="writtenReview" name="writtenReview" rows="5"></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="userName">Your Name <span class="field-hint">(optional)</span></label>
+          <input id="userName" name="userName" type="text" autocomplete="name" />
+        </div>
+
+        <input class="submit-button" type="submit" value="Submit Review" />
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; <span id="currentyear"></span> Emmanuel Kolawole
+        <span class="footer-divider">|</span> Ogun, Nigeria
+      </p>
+      <p id="lastModified"></p>
+    </footer>
+  </body>
+</html>
