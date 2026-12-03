@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Plan a nature-focused day trip in Ogun State with a practical preference form." />
+    <title>Ogun River &amp; Roots | Plan a Visit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Ogun River and Roots home"><span class="brand-mark" aria-hidden="true">OR</span><span>Ogun River <span class="brand-amp">&amp;</span> Roots</span></a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="visit.html" aria-current="page">Plan a visit</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <header class="page-heading">
+        <p class="eyebrow">Trip preferences</p>
+        <h1>Prepare for a <span>better outing.</span></h1>
+        <p>Tell us what kind of visit you prefer. Your choices will be saved on this device for easy reference.</p>
+      </header>
+      <div class="form-layout">
+        <form id="visit-form" class="form-card">
+          <fieldset>
+            <legend>Plan details</legend>
+            <div class="form-grid">
+              <div class="form-field"><label for="visitor-name">Name</label><input id="visitor-name" name="visitorName" type="text" autocomplete="name" required /></div>
+              <div class="form-field"><label for="trip-date">Preferred date</label><input id="trip-date" name="tripDate" type="date" required /></div>
+              <div class="form-field">
+                <label for="trip-type">Trip type</label>
+                <select id="trip-type" name="tripType" required>
+                  <option value="">Choose a trip type</option>
+                  <option value="day-out">Relaxing day out</option>
+                  <option value="family">Family outing</option>
+                  <option value="photography">Photography walk</option>
+                  <option value="short-hike">Short hike</option>
+                </select>
+              </div>
+              <div class="form-field"><label for="party-size">Number of people</label><input id="party-size" name="partySize" type="number" min="1" max="20" value="1" required /></div>
+              <div class="form-field form-field-full">
+                <fieldset>
+                  <legend>Interests</legend>
+                  <div class="checkbox-grid">
+                    <label><input type="checkbox" name="interest" value="River scenery" /> River scenery</label>
+                    <label><input type="checkbox" name="interest" value="Forest walks" /> Forest walks</label>
+                    <label><input type="checkbox" name="interest" value="Local culture" /> Local culture</label>
+                    <label><input type="checkbox" name="interest" value="Photography" /> Photography</label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="form-field form-field-full"><label for="notes">Packing or access notes</label><textarea id="notes" name="notes" maxlength="300" placeholder="Accessibility needs, supplies, or questions"></textarea></div>
+            </div>
+          </fieldset>
+          <button class="button submit-button" type="submit">Save my plan</button>
+        </form>
+        <aside class="summary-card" aria-live="polite">
+          <p class="section-label">Your visit plan</p>
+          <h2>Plan summary</h2>
+          <p id="plan-summary">Complete the form to create a summary. It will also be stored on this device.</p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="currentyear"></span> Ogun River &amp; Roots</p>
+      <p><a href="references.html">References</a></p>
+    </footer>
+  </body>
+</html>

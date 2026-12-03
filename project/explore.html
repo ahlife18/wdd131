@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse nature destinations and outdoor experiences in Ogun State." />
+    <title>Ogun River &amp; Roots | Explore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Ogun River and Roots home"><span class="brand-mark" aria-hidden="true">OR</span><span>Ogun River <span class="brand-amp">&amp;</span> Roots</span></a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="explore.html" aria-current="page">Explore</a>
+          <a href="visit.html">Plan a visit</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <header class="page-heading">
+        <p class="eyebrow">Destination guide</p>
+        <h1>Explore Ogun <span>outdoors.</span></h1>
+        <p>Filter by the kind of setting you prefer, then save favorites for your next trip.</p>
+      </header>
+      <section aria-labelledby="destination-list-heading">
+        <h2 id="destination-list-heading" class="section-heading">Places to consider</h2>
+        <div class="filter-bar" aria-label="Filter destinations">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="river" aria-pressed="false">Rivers</button>
+          <button class="filter-button" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+          <button class="filter-button" type="button" data-filter="culture" aria-pressed="false">Culture</button>
+        </div>
+        <p id="saved-explore-summary" class="saved-summary" aria-live="polite"></p>
+        <div id="destination-grid" class="destination-grid"></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="currentyear"></span> Ogun River &amp; Roots</p>
+      <p><a href="references.html">References</a></p>
+    </footer>
+  </body>
+</html>
