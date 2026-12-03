@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Create a personal checklist for comparing body lotions and creams by texture and label preferences." />
+    <title>Cream &amp; Lotion Guide | Choose a Lotion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Cream and Lotion Guide home"><span class="brand-mark" aria-hidden="true">C+L</span><span>Cream <span class="brand-amp">&amp;</span> Lotion Guide</span></a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Basics</a>
+          <a href="ingredients.html">Ingredients</a>
+          <a href="choose.html" aria-current="page">Choose a lotion</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <header class="page-heading">
+        <p class="eyebrow">Personal comparison checklist</p>
+        <h1>What matters <span>to you?</span></h1>
+        <p>Choose the qualities you prefer, then use your checklist to compare product labels. Your answers stay in this browser.</p>
+      </header>
+      <div class="form-layout">
+        <form id="preference-form" class="form-card">
+          <fieldset>
+            <legend>Product preferences</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="texture">Texture preference</label>
+                <select id="texture" name="texture" required>
+                  <option value="">Choose a texture</option>
+                  <option value="light">Light and easy to spread</option>
+                  <option value="rich">Rich and creamy</option>
+                  <option value="either">I am open to either</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="scent">Fragrance preference</label>
+                <select id="scent" name="scent" required>
+                  <option value="">Choose a preference</option>
+                  <option value="fragrance-free">Prefer fragrance-free</option>
+                  <option value="scented">I enjoy scented products</option>
+                  <option value="either">No preference</option>
+                </select>
+              </div>
+              <div class="form-field form-field-full">
+                <fieldset>
+                  <legend>Ingredient roles to learn about</legend>
+                  <div class="checkbox-grid">
+                    <label><input type="checkbox" name="role" value="humectant" /> Humectants</label>
+                    <label><input type="checkbox" name="role" value="emollient" /> Emollients</label>
+                    <label><input type="checkbox" name="role" value="occlusive" /> Occlusives</label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="form-field form-field-full">
+                <label for="notes">What else do you want to compare?</label>
+                <textarea id="notes" name="notes" maxlength="240" placeholder="For example: packaging, price range, or how quickly it spreads"></textarea>
+              </div>
+            </div>
+          </fieldset>
+          <button class="button submit-button" type="submit">Save my checklist</button>
+        </form>
+        <aside class="summary-card" aria-live="polite">
+          <p class="section-label">Your comparison checklist</p>
+          <h2>Start with your preferences</h2>
+          <p id="preference-summary">Complete the form to create your checklist. It will be saved on this device.</p>
+        </aside>
+      </div>
+      <aside class="notice notice-compact">
+        <p>This tool does not diagnose skin conditions or recommend a treatment. Compare labels and product directions; ask a qualified health professional about personal skin concerns.</p>
+      </aside>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="currentyear"></span> Cream &amp; Lotion Guide</p>
+      <p><a href="references.html">References</a></p>
+    </footer>
+  </body>
+</html>

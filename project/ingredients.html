@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Learn about common body moisturizer ingredients and their broad roles in a formula." />
+    <title>Cream &amp; Lotion Guide | Ingredients</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Cream and Lotion Guide home"><span class="brand-mark" aria-hidden="true">C+L</span><span>Cream <span class="brand-amp">&amp;</span> Lotion Guide</span></a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Basics</a>
+          <a href="ingredients.html" aria-current="page">Ingredients</a>
+          <a href="choose.html">Choose a lotion</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <header class="page-heading">
+        <p class="eyebrow">Ingredient guide</p>
+        <h1>Get to know <span>the label.</span></h1>
+        <p>These are examples of ingredients used in moisturizers. A product can combine several roles, and the ingredient list alone does not predict how it will feel on everyone.</p>
+      </header>
+      <section aria-labelledby="ingredient-library-heading">
+        <h2 id="ingredient-library-heading" class="section-heading">Browse by general role</h2>
+        <div class="filter-bar" aria-label="Filter ingredients by role">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All ingredients</button>
+          <button class="filter-button" type="button" data-filter="humectant" aria-pressed="false">Humectants</button>
+          <button class="filter-button" type="button" data-filter="emollient" aria-pressed="false">Emollients</button>
+          <button class="filter-button" type="button" data-filter="occlusive" aria-pressed="false">Occlusives</button>
+        </div>
+        <p id="saved-ingredient-summary" class="saved-summary" aria-live="polite"></p>
+        <div id="ingredient-grid" class="ingredient-grid"></div>
+      </section>
+      <aside class="notice notice-compact">
+        <h2>Ingredient names are only one part of the picture</h2>
+        <p>Formula, concentration, packaging, directions, and personal preference all matter. If you have a known sensitivity, check the full label and follow advice from a qualified professional.</p>
+      </aside>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="currentyear"></span> Cream &amp; Lotion Guide</p>
+      <p><a href="references.html">References</a></p>
+    </footer>
+  </body>
+</html>
